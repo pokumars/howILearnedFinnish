@@ -1,6 +1,10 @@
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import { ArrowRight, FileText, BookOpen } from "lucide-react";
+import { ArrowRight, FileText, BookOpen, ClipboardCheck } from "lucide-react";
+import {
+  CITIZENSHIP_WAITLIST_HEADING,
+  CITIZENSHIP_WAITLIST_URL,
+} from "@/components/CitizenshipWaitlist";
 import Image from "next/image";
 import { buildMetadata } from "@/lib/metadata";
 import type { Metadata } from "next";
@@ -127,6 +131,13 @@ const quickLinks = [
     description: "Finnish learning materials and guides",
     href: "/resources",
     color: "bg-orange-500",
+  },
+  {
+    icon: <ClipboardCheck className="w-6 h-6 text-white" />,
+    title: CITIZENSHIP_WAITLIST_HEADING,
+    description: "A separate app I'm building to help you study. Join the waitlist",
+    href: CITIZENSHIP_WAITLIST_URL,
+    color: "bg-purple-600",
   },
 ];
 

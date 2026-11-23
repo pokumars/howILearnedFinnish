@@ -9,6 +9,10 @@ import { blogPosts } from "@/data/blog-posts";
 import { tagData } from "@/data/tags";
 import { getArchivePicks } from "@/lib/archive-picks";
 import SupportBar from "@/components/SupportBar";
+import {
+  CITIZENSHIP_WAITLIST_HEADING,
+  CITIZENSHIP_WAITLIST_URL,
+} from "@/components/CitizenshipWaitlist";
 
 // Rebuild at most once a day so the archive picks rotate
 export const revalidate = 86400;
@@ -108,6 +112,29 @@ export default function Home() {
           </div>
         </section>
       )}
+
+      {/* Citizenship test waitlist (separate app by the author) */}
+      <section className="bg-white border-b border-gray-100">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+          <a
+            href={CITIZENSHIP_WAITLIST_URL}
+            className="group flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3 text-gray-800"
+            data-umami-event="citizenship_waitlist_click"
+            data-umami-event-source="homepage_strip"
+          >
+            <span className="text-xs font-semibold uppercase tracking-wide text-purple-600">
+              New app
+            </span>
+            <span>
+              {CITIZENSHIP_WAITLIST_HEADING} A separate app I&apos;m building.{" "}
+              <span className="font-medium text-purple-700 group-hover:underline">
+                Join the waitlist
+              </span>
+            </span>
+            <ArrowRight className="hidden sm:block w-4 h-4 text-purple-600 transition-transform group-hover:translate-x-1" />
+          </a>
+        </div>
+      </section>
 
       {/* Start Here */}
       <section id="start-here" className="py-12 bg-white scroll-mt-4">

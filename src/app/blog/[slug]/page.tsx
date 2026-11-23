@@ -12,8 +12,8 @@ import { buildMetadata } from "@/lib/metadata";
 import { generateArticleSchema, generateBreadcrumbSchema } from "@/lib/schema";
 import { JsonLd } from "@/components/JsonLd";
 import ReadNext from "@/components/ReadNext";
-import SharePrompt from "@/components/SharePrompt";
 import SupportBar from "@/components/SupportBar";
+import CitizenshipWaitlist from "@/components/CitizenshipWaitlist";
 import { resolveReadNextList } from "@/lib/read-next";
 
 // Splits rendered article HTML roughly in half at a paragraph boundary, so a
@@ -89,6 +89,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   // Process markdown content with proper HTML output
   const processedContent = marked(post.content) as string;
   const [contentTop, contentBottom] = splitContentAtMidpoint(processedContent);
+  const isCitizenshipPost = post.slug.includes("citizenship");
 
   const articleSchema = generateArticleSchema({
     slug: post.slug,
@@ -167,7 +168,14 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             )}
           </header>
 
-          <SupportBar source={`blog_${post.slug}_top`} />
+          {/* Citizenship posts lead with the waitlist; PassiPRO keeps the mid slot */}
+          {isCitizenshipPost ? (
+            <div className="my-8">
+              <CitizenshipWaitlist source={`blog_${post.slug}_top`} />
+            </div>
+          ) : (
+            <SupportBar source={`blog_${post.slug}_top`} />
+          )}
 
           {/* Article Content */}
           <article className="prose prose-lg max-w-none">
@@ -190,14 +198,11 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             />
           </article>
 
-          <div className="mt-12">
-            <SharePrompt
-              path={`/blog/${post.slug}`}
-              heading="Know someone who'd find this useful? Send it to them."
-              text={post.title}
-              context="blog"
-            />
-          </div>
+          {isCitizenshipPost && (
+            <div className="mt-12">
+              <CitizenshipWaitlist source={`blog_${post.slug}_bottom`} />
+            </div>
+          )}
 
           {post.readNext && (
             <div className="mt-12 pt-10 border-t border-gray-100">

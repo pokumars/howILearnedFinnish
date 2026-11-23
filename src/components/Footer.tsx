@@ -1,5 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
+import {
+  CITIZENSHIP_WAITLIST_HEADING,
+  CITIZENSHIP_WAITLIST_URL,
+} from "@/components/CitizenshipWaitlist";
 
 const hubLinks = [
   { href: "/", label: "Episodes" },
@@ -49,6 +53,18 @@ export default function Footer() {
             </Link>
           ))}
         </nav>
+
+        <p className="text-center text-sm text-gray-400 mb-6">
+          {CITIZENSHIP_WAITLIST_HEADING} A separate app I&apos;m building:{" "}
+          <a
+            href={CITIZENSHIP_WAITLIST_URL}
+            className="text-gray-200 underline underline-offset-2 hover:text-white transition-colors duration-200"
+            data-umami-event="citizenship_waitlist_click"
+            data-umami-event-source="footer"
+          >
+            Join the waitlist
+          </a>
+        </p>
 
         <div className="flex flex-col md:flex-row justify-between items-center border-t border-gray-700 pt-6">
           <div className="text-sm text-gray-300 mb-4 md:mb-0">
