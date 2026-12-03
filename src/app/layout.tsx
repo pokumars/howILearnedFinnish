@@ -74,10 +74,29 @@ export default function RootLayout({
       <body className={borna.className}>
         <FeedbackProvider>{children}</FeedbackProvider>
         {isProduction && (
+          <Script id="umami-cloud-filter" strategy="beforeInteractive">
+            {`window.umamiCloudBeforeSend = function (type, payload) {
+              if (payload && payload.name) return false;
+              return payload;
+            };`}
+          </Script>
+        )}
+        {isProduction && (
           <Script
+            id="umami-cloud"
             defer
             src="https://cloud.umami.is/script.js"
             data-website-id="38d1ec83-411e-46ef-824f-8736488c7ae9"
+            data-before-send="umamiCloudBeforeSend"
+            strategy="afterInteractive"
+          />
+        )}
+        {isProduction && (
+          <Script
+            id="umami-self-hosted"
+            defer
+            src="https://umami-orpin-gamma-93.vercel.app/script.js"
+            data-website-id="cc4b36e8-1759-4c75-b75f-665e2fb7c191"
             strategy="afterInteractive"
           />
         )}
