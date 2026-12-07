@@ -1861,4 +1861,104 @@ I aim to have a total of **10–15 episodes**. It is essential for me that this 
 - 🎵 **Amazon Music**: [https://music.amazon.com/podcasts/2d25ed33-22f6-4050-a54e-26af59c99c48/how-i-learned-finnish-with-ohe](https://music.amazon.com/podcasts/2d25ed33-22f6-4050-a54e-26af59c99c48/how-i-learned-finnish-with-ohe)  
 - 🎥 **TikTok**: [https://www.tiktok.com/@how_i_learned_finnish](https://www.tiktok.com/@how_i_learned_finnish)`,
   },
+  {
+    slug: "how-to-learn-finnish-as-a-beginner",
+    readNext: [
+      "/episode/5",
+      "/episode/13",
+      "/resources/apps-and-digital-tools",
+      "/resources/tv-and-video",
+    ],
+    title: "How to Learn Finnish as a Complete Beginner: A Practical Roadmap",
+    author: 'Oheneba "Ohe" Poku-Marboah',
+    authorUrl: "https://x.com/pokumars",
+    publishDate: "2026-12-07",
+    metaDescription:
+      "Starting Finnish from zero? Here's a practical, step-by-step roadmap for absolute beginners: what to learn first, which free resources actually help, and how to build a habit that sticks.",
+    excerpt:
+      "Finnish has a reputation for being nearly impossible to learn. It isn't. The first few months just trip up almost everyone the same way. Here's where to actually start, in the order that works.",
+    content: `Every few weeks someone messages me a version of the same thing: *"I want to learn Finnish. Can you guide me?"* Usually they haven't started yet, and usually they're a little scared of it. Finnish has a reputation as one of the hardest languages for English speakers to pick up: fifteen grammatical cases, no relation to English or Swedish vocabulary, a writing system that looks deceptively phonetic and isn't quite.
+
+Here's the reassuring part: every guest on this podcast started exactly where you are now, at zero, usually as an adult with a job or kids or both. [Deborah went from zero Finnish to Finnish law school in three years](/episode/5). None of them had a secret. They just started in a sensible order and kept going. This is that order.
+
+## Step 1: Fix your expectations first
+
+Finnish fluency is not a six-month project, and anyone who tells you otherwise is selling something. A realistic timeline for most adults, studying consistently, looks like:
+
+- **0 to 3 months:** survival phrases, basic sentence structure, you can introduce yourself
+- **6 to 12 months:** you can follow simple conversations and handle everyday errands
+- **1 to 2 years:** you're conversational, you can follow Finnish TV and radio with effort
+- **2 to 4 years:** working or near-fluent, depending on how much immersion you get
+
+This isn't meant to discourage you. It's meant to stop you from quitting in month three because you don't feel "fluent" yet. Nobody does, at that point. The guests who made it to a high level all describe long stretches where progress felt invisible before it suddenly wasn't.
+
+## Step 2: Learn to hear and say the sounds before anything else
+
+Finnish spelling is consistent. Unlike English, every letter is pronounced, and pronounced the same way every time. That's genuinely good news: once you learn the sounds, you can read almost any Finnish word out loud correctly, even ones you've never seen.
+
+The two things that trip people up early:
+
+- **Double letters are not decorative.** *tuli* (fire) and *tuuli* (wind) are different words because of vowel length. *kuka* and *kukka* are different because of consonant length. Say the long ones noticeably longer. This matters more than almost anything else for being understood.
+- **Stress always falls on the first syllable.** Always. This is one rule English doesn't give you for free, and getting it right from day one saves you from building a bad accent you'll have to unlearn later.
+
+Spend your first week just listening and repeating, before you worry about grammar at all.
+
+## Step 3: Learn functional phrases, not vocabulary lists
+
+Don't start by memorizing the alphabet of random nouns. Start with the handful of phrases you'll actually reuse every single day:
+
+- Greetings and basic courtesy: *Hei*, *Kiitos*, *Anteeksi*, *Mitä kuuluu?*
+- The question words: *mikä/mitä* (what), *kuka* (who), *missä* (where), *milloin* (when), *miksi* (why), *miten* (how)
+- "I am / I have / I want / I need": *Minä olen*, *Minulla on*, *Minä haluan*, *Minä tarvitsen*
+- Numbers 1 to 20 and basic time words
+- **Your own catchphrases.** The things you personally say all the time in your native language or in English: your go-to joke, your usual complaint about the weather, the thing you say when you hand someone their coffee, how you greet your kids when you pick them up. Translate those specific sentences into Finnish and learn them by heart.
+
+That last one is easy to skip, but it's one of the cheapest sources of extra reps you have. [Ohe's own approach during his year of Finnish-only immersion](/episode/2) wasn't built around grammar drills. It was about getting his "commonly stated sentences" to come out naturally in Finnish. You already say these sentences constantly in whatever language you use now, so once you've translated them, you get a free repetition every time the situation that triggers them comes up. You don't need extra study time for this, just the sentence you were always going to say anyway.
+
+This gives you a scaffold you can slot new words into almost immediately, instead of a pile of flashcards with nothing to hang them on.
+
+## Step 4: Start speaking by day two
+
+Not day thirty. Day two. This is the step beginners get wrong most often, because it feels backwards: surely you should learn some Finnish before you try to speak it? But you don't need full sentences or correct grammar to be understood. Think "me Tarzan, you Jane": if you point at something and say the wrong form of the word, the other person still understands what you mean. The goal at the start isn't to sound sophisticated. It's to get your point across, then correct as you go, building on that base one fix at a time.
+
+[Anita arrived in Finland in 1996](/episode/3) and survived her entire first year with a trick that broke every grammar rule and worked anyway: she never bothered conjugating the second verb in a sentence. Instead of the correct *"Minä haluan syödä"* (I want to eat), she chained the base forms together: *"Minä halua syödä"*, for every verb she needed. It's technically wrong. Finns understood her every time, and, in her words, "they don't laugh at you. They'll try very hard to get what you want." A workable, ungrammatical sentence beats a grammatically perfect one you never say out loud.
+
+Use the phrases from Step 3 on real people starting today: a cashier, a neighbor, a colleague. Say your sentence wrong. Get understood anyway. Notice the correction if someone gives you one. Repeat tomorrow with the correction folded in. That loop, run daily from the very beginning, does more for you than weeks of silent study.
+
+Look for a *kielikahvila* (language café) in your city too. They're free, casual, and built for exactly this kind of low-stakes practice. If you have Finnish-speaking colleagues, friends, or neighbors, ask them to let you try a sentence or two before switching to English; most Finns will happily meet you there.
+
+[Jojo put his finger on the real variable](/episode/8): in his reception-center classes, everyone had access to the same lessons, but people's progress diverged almost entirely based on mentality. "Depending on what mentality you had... you decide you want to learn Finnish or not." The decision to actually speak, badly, from day one, mattered more than talent or circumstance.
+
+## Step 5: Pick one structured resource and stick with it for a few months
+
+You don't need five apps and three textbooks running at once. You need one spine to hold everything else together.
+
+- **If you like apps and want zero friction:** start with Duolingo, but ignore the streak counter. The streak gives you a false sense of achievement for logging in and doing one minute of exercises. It rewards consistency of appearance, not volume of repetition. Aim instead for 90 minutes or more a day if you're serious about using it, because what actually moves your Finnish forward is the sheer number of reps, not an unbroken calendar. Nearly every guest on the podcast used Duolingo early on, and it's genuinely good for the absolute basics, but every single one of them also said it stopped being enough once they got past the beginner stage. Treat it as a warm-up, not a destination. [More on the apps and tools guests actually used](/resources/apps-and-digital-tools).
+- **If you're teaching yourself from books, without a class:** [Chloe built her entire first year of Finnish this way](/episode/13), before she could even get into an integration course, and her three recommendations hold up well. *Suomi Sun*, a textbook that comes with a CD and dictionary built specifically for independent English-speaking learners, was her starting point. *Finnish for Foreigners*, a four-book series that gets harder as you go, was the one she kept coming back to; it works well if you're comfortable with English, since the books explain things bilingually. And once you can handle very simple sentences, *Punainen kuin veri* ("Red Like Blood") is a Finnish murder mystery written in *selkokieli* (plain Finnish), with audio read aloud on Spotify and vocabulary support. It's real reading for pleasure, not a classroom exercise. One warning from Chloe: *Suomen Mestari*, the most-recommended textbook on this podcast overall, is "designed to use with a teacher" and can leave independent learners stuck without anyone to explain a wrong answer, so save it for when you have a class or tutor.
+- **If you're in Finland as an immigrant:** look into your municipality's *kotoutumisohjelma* (integration program). [Jojo started this way straight out of a Red Cross reception center as an asylum seeker](/episode/8), with classes built into the asylum process itself. [Magdalene enrolled in a very basic-level course through an NGO](/episode/7) while waiting for her study place to open up. Both are proof that you don't need much money or a polished plan to get your first real structure. You just need to show up to the course that's already available to you.
+
+## Step 6: Build daily input before you can produce much output
+
+This is the step most beginners skip, and it's the one that matters most. You don't need to be able to speak well yet to start listening constantly.
+
+- *Yle Uutiset Selkosuomeksi* is the national broadcaster's news in slow, simplified Finnish. Erik called it "by far the best way to learn listening skills," and other guests said the same.
+- *Pikku Kakkonen* and *Muumit* on Yle Areena: children's programming is not a joke recommendation. It's slow, repetitive, and built to be understood, which is exactly what a beginner needs.
+- Put Finnish radio or a Finnish podcast on in the background during chores, commutes, or cooking. You won't understand most of it at first. That's fine. You're training your ear to the rhythm of the language before you train your mouth to produce it.
+
+See the [full list of TV, radio, and podcasts guests actually used](/resources/tv-and-video) at different stages.
+
+## The mistakes to avoid
+
+- **Trying to learn all 15 cases before you say a sentence.** You'll get there. You don't need them in month one.
+- **Switching resources every two weeks.** Consistency with one mediocre resource beats hopping between five great ones.
+- **Avoiding speaking until you feel "ready."** You won't feel ready. Speak anyway.
+- **Comparing your month 3 to someone else's year 3.** Every guest on this podcast had a slow, unglamorous beginning.
+
+## What comes after the beginner stage
+
+Once you can hold a basic conversation and your listening starts catching up, the next bottleneck is usually the gap between "textbook Finnish" and real spoken Finnish. That's a different problem with its own fix, which I wrote about separately: [Not Fluent After YKI? Why It Happens (and How to Fix It)](/blog/not-fluent-after-yki).
+
+For now, though: pick your one resource, learn your ten functional phrases, put some Finnish audio on today, and start. Every person on this podcast who's now fluent was once exactly as unsure as you are right now.
+`,
+  },
 ];
