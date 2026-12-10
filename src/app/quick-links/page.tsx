@@ -1,10 +1,12 @@
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import { ArrowRight, FileText, BookOpen, ClipboardCheck } from "lucide-react";
 import {
-  CITIZENSHIP_WAITLIST_HEADING,
-  CITIZENSHIP_WAITLIST_URL,
-} from "@/components/CitizenshipWaitlist";
+  ArrowRight,
+  FileText,
+  BookOpen,
+  ClipboardCheck,
+  Headphones,
+} from "lucide-react";
 import Image from "next/image";
 import { buildMetadata } from "@/lib/metadata";
 import type { Metadata } from "next";
@@ -16,6 +18,28 @@ export const metadata: Metadata = buildMetadata({
     "Find all How I Learned Finnish links in one place — podcast platforms, social media, blog, and Finnish learning resources.",
   path: "/quick-links",
 });
+// Same waitlist page as CITIZENSHIP_WAITLIST_URL, tagged so FinlandCitizenshipTest.fi
+// can tell bio-link (Instagram/TikTok) visitors apart from other referrals.
+const CITIZENSHIP_BIO_URL =
+  "https://www.finlandcitizenshiptest.fi/en?utm_source=howilearnedfinnish&utm_medium=quick_links&utm_campaign=bio_link#waitlist";
+
+const choices = [
+  {
+    icon: <ClipboardCheck className="w-7 h-7 text-white" />,
+    title: "Preparing for the Finnish citizenship test?",
+    description: "Join the waitlist for FinlandCitizenshipTest.fi",
+    href: CITIZENSHIP_BIO_URL,
+    color: "bg-blue-600",
+  },
+  {
+    icon: <Headphones className="w-7 h-7 text-white" />,
+    title: "Want to learn Finnish?",
+    description: "Listen to the How I Learned Finnish podcast",
+    href: "#podcast",
+    color: "bg-purple-600",
+  },
+];
+
 const width = 24;
 const height = 24;
 
@@ -132,13 +156,6 @@ const quickLinks = [
     href: "/resources",
     color: "bg-orange-500",
   },
-  {
-    icon: <ClipboardCheck className="w-6 h-6 text-white" />,
-    title: CITIZENSHIP_WAITLIST_HEADING,
-    description: "A separate app I'm building to help you study. Join the waitlist",
-    href: CITIZENSHIP_WAITLIST_URL,
-    color: "bg-purple-600",
-  },
 ];
 
 export default function QuickLinks() {
@@ -146,15 +163,40 @@ export default function QuickLinks() {
     <div className="min-h-screen bg-white">
       <Navigation />
 
-      {/* Hero Section */}
-      <section className="bg-purple-600 text-white py-16 md:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl md:text-6xl font-bold mb-4">
+      {/* Two doors: citizenship test or podcast */}
+      <section className="pt-6 pb-8 bg-gray-50">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h1 className="sr-only">
             How I Learned Finnish - with Ohe
           </h1>
-          <p className="text-xl md:text-2xl">
-            All important links in one place
-          </p>
+          <div className="grid gap-4 md:grid-cols-2">
+            {choices.map((choice) => (
+              <a
+                key={choice.title}
+                href={choice.href}
+                className={`${choice.color} text-white rounded-xl p-6 shadow-md hover:shadow-lg hover:brightness-110 transition duration-200 flex items-center justify-between gap-4 group`}
+                data-umami-event="quick_link_click"
+                data-umami-event-link-title={choice.title}
+                data-umami-event-destination={choice.href}
+                data-umami-event-link-section="choice"
+              >
+                <div className="flex items-center gap-4">
+                  <div className="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                    {choice.icon}
+                  </div>
+                  <div>
+                    <h2 className="font-bold text-lg leading-snug">
+                      {choice.title}
+                    </h2>
+                    <p className="text-white/90 text-sm mt-1">
+                      {choice.description}
+                    </p>
+                  </div>
+                </div>
+                <ArrowRight className="w-5 h-5 flex-shrink-0 group-hover:translate-x-1 transition-transform duration-200" />
+              </a>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -191,8 +233,11 @@ export default function QuickLinks() {
       </section>
 
       {/* Quick Links Grid */}
-      <section className="py-12 bg-gray-50">
+      <section id="podcast" className="py-12 bg-gray-50 scroll-mt-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-xl font-bold text-gray-800 mb-4">
+            Listen to the podcast
+          </h2>
           <div className="grid gap-4">
             {quickLinks.map((link) => (
               <a
