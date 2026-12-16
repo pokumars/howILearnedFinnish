@@ -16,6 +16,7 @@ import { BASE_URL } from "@/lib/config";
 import ReadNext from "@/components/ReadNext";
 import { resolveReadNextList } from "@/lib/read-next";
 import SupportBar from "@/components/SupportBar";
+import AppPromoSection from "@/components/AppPromoSection";
 import CitizenshipWaitlist from "@/components/CitizenshipWaitlist";
 
 interface CategoryPageProps {
@@ -119,7 +120,7 @@ export default async function ResourceCategoryPage({ params }: CategoryPageProps
             {totalMentions} mention{totalMentions !== 1 ? "s" : ""} · {uniqueGuests} guest
             {uniqueGuests !== 1 ? "s" : ""}
           </p>
-          <SupportBar source={`resources_${cat.slug}_top`} />
+          <AppPromoSection source={`resources_${cat.slug}_top`} />
           {cat.slug === "exams-and-certifications" && (
             <div className="max-w-3xl">
               <CitizenshipWaitlist source={`resources_${cat.slug}`} />

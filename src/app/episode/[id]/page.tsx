@@ -25,6 +25,7 @@ import VideoEmbed from "@/components/VideoEmbed";
 import SharePrompt from "@/components/SharePrompt";
 import ReportProblemButton from "@/components/feedback/ReportProblemButton";
 import SupportBar from "@/components/SupportBar";
+import AppPromoSection from "@/components/AppPromoSection";
 
 interface EpisodePageProps {
   params: Promise<{
@@ -251,7 +252,7 @@ export default async function EpisodePage({ params }: EpisodePageProps) {
             </div>
           </header>
 
-          <SupportBar source={`episode_${episode.id}_top`} />
+          <AppPromoSection source={`episode_${episode.id}_top`} />
 
           {/* Video/Audio Player Section */}
           <div className="mb-8">

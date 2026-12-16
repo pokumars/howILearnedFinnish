@@ -13,6 +13,7 @@ import { generateArticleSchema, generateBreadcrumbSchema } from "@/lib/schema";
 import { JsonLd } from "@/components/JsonLd";
 import ReadNext from "@/components/ReadNext";
 import SupportBar from "@/components/SupportBar";
+import AppPromoSection from "@/components/AppPromoSection";
 import CitizenshipWaitlist from "@/components/CitizenshipWaitlist";
 import { resolveReadNextList } from "@/lib/read-next";
 
@@ -174,7 +175,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               <CitizenshipWaitlist source={`blog_${post.slug}_top`} />
             </div>
           ) : (
-            <SupportBar source={`blog_${post.slug}_top`} />
+            <AppPromoSection source={`blog_${post.slug}_top`} />
           )}
 
           {/* Article Content */}

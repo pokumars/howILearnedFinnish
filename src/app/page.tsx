@@ -8,7 +8,7 @@ import { episodes } from "@/constants/episodes";
 import { blogPosts } from "@/data/blog-posts";
 import { tagData } from "@/data/tags";
 import { getArchivePicks } from "@/lib/archive-picks";
-import SupportBar from "@/components/SupportBar";
+import AppPromoSection from "@/components/AppPromoSection";
 import {
   CITIZENSHIP_WAITLIST_HEADING,
   CITIZENSHIP_WAITLIST_URL,
@@ -169,7 +169,7 @@ export default function Home() {
 
       <section className="py-4 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SupportBar source="home" />
+          <AppPromoSection source="home" />
         </div>
       </section>
 

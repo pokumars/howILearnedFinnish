@@ -16,6 +16,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { BASE_URL } from "@/lib/config";
 import SharePrompt from "@/components/SharePrompt";
 import SupportBar from "@/components/SupportBar";
+import AppPromoSection from "@/components/AppPromoSection";
 import { linkifyGuestNames } from "@/components/GuestLinkedText";
 
 interface TagHubPageProps {
@@ -101,7 +102,7 @@ export default async function TagHubPage({ params }: TagHubPageProps) {
           <p className="mt-6 text-sm text-gray-400">
             {tagEpisodes.length} episode{tagEpisodes.length !== 1 ? "s" : ""}
           </p>
-          <SupportBar source={`learn-finnish_${tag.slug}_top`} />
+          <AppPromoSection source={`learn-finnish_${tag.slug}_top`} />
         </div>
       </section>
 

@@ -10,7 +10,7 @@ import {
 import Image from "next/image";
 import { buildMetadata } from "@/lib/metadata";
 import type { Metadata } from "next";
-import SupportBar from "@/components/SupportBar";
+import AppPromoSection from "@/components/AppPromoSection";
 
 export const metadata: Metadata = buildMetadata({
   title: "Quick Links | How I Learned Finnish",
@@ -271,7 +271,7 @@ export default function QuickLinks() {
 
       <section className="py-4 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SupportBar source="quick-links" />
+          <AppPromoSection source="quick-links" />
         </div>
       </section>
       {/* About Ohe Section */}

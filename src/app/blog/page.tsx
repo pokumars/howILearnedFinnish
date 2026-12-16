@@ -6,7 +6,7 @@ import { buildMetadata } from "@/lib/metadata";
 import { BASE_URL } from "@/lib/config";
 import { blogPosts } from "@/data/blog-posts";
 import { JsonLd } from "@/components/JsonLd";
-import SupportBar from "@/components/SupportBar";
+import AppPromoSection from "@/components/AppPromoSection";
 
 export const metadata: Metadata = buildMetadata({
   title: "Blog & Articles | How I Learned Finnish",
@@ -52,7 +52,7 @@ export default function BlogPage() {
 
       <section className="py-4 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SupportBar source="blog-hub" />
+          <AppPromoSection source="blog-hub" />
         </div>
       </section>
 
