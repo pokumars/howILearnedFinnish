@@ -10,12 +10,14 @@ const STORE_LINKS = {
     screenshot: "/passipro/phone-hygiene.png",
     googlePlay: "https://play.google.com/store/apps/details?id=com.passipro.app",
     appStore: "https://apps.apple.com/app/id6828440635",
+    website: HYGIENE_URL,
   },
   alcohol: {
     label: "Alcohol Pass",
     screenshot: "/passipro/phone-alcohol.png",
     googlePlay: "https://play.google.com/store/apps/details?id=com.passipro.alcohol",
     appStore: "https://apps.apple.com/app/id6828564458",
+    website: ALCOHOL_URL,
   },
 } as const;
 
@@ -98,6 +100,13 @@ export default function AppPromoSection({ source }: AppPromoSectionProps) {
                     />
                   </a>
                 </div>
+                <a
+                  href={app.website}
+                  {...eventProps(key, "website")}
+                  className="mt-2 text-xs text-gray-600 underline hover:text-gray-900"
+                >
+                  Or sign up on the website for a better price
+                </a>
               </div>
             );
           })}
