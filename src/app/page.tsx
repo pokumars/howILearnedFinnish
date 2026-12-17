@@ -167,12 +167,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-4 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <AppPromoSection source="home" />
-        </div>
-      </section>
-
       {/* Latest Episode */}
       <section className="py-12 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -206,6 +200,12 @@ export default function Home() {
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
+        </div>
+      </section>
+
+      <section className="py-4 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <AppPromoSection source="home" />
         </div>
       </section>
 
