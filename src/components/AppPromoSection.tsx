@@ -40,8 +40,8 @@ export default function AppPromoSection({ source }: AppPromoSectionProps) {
 
   return (
     <div className="my-8 border border-[#FFD166] bg-[#FFD166]/15 rounded-lg overflow-hidden not-prose">
-      <div className="px-4 py-6 sm:px-8 sm:py-8">
-        <p className="text-base sm:text-lg font-semibold text-gray-900 text-center">
+      <div className="px-3 py-4 sm:px-8 sm:py-8">
+        <p className="text-sm sm:text-lg font-semibold text-gray-900 text-center">
           Looking for work? Improve your chances by getting the{" "}
           <a
             href={HYGIENE_URL}
@@ -69,7 +69,7 @@ export default function AppPromoSection({ source }: AppPromoSectionProps) {
           ).
         </p>
 
-        <div className="mt-6 grid gap-8 sm:grid-cols-2">
+        <div className="mt-6 grid grid-cols-2 gap-4 sm:gap-8">
           {(Object.keys(STORE_LINKS) as Array<keyof typeof STORE_LINKS>).map((key) => {
             const app = STORE_LINKS[key];
             return (
@@ -79,16 +79,19 @@ export default function AppPromoSection({ source }: AppPromoSectionProps) {
                   alt={`${app.label} app screenshot`}
                   width={180}
                   height={277}
-                  className="rounded-xl shadow-sm"
+                  className="w-24 sm:w-[180px] h-auto rounded-xl shadow-sm"
                 />
-                <p className="mt-3 text-sm font-semibold text-gray-800">{app.label}</p>
-                <div className="mt-3 flex items-center gap-2">
+                <p className="mt-2 sm:mt-3 text-xs sm:text-sm font-semibold text-gray-800">
+                  {app.label}
+                </p>
+                <div className="mt-2 sm:mt-3 flex flex-col sm:flex-row items-center gap-1.5 sm:gap-2">
                   <a href={app.appStore} {...eventProps(key, "app_store")}>
                     <Image
                       src="/passipro/app-store-badge.svg"
                       alt="Download on the App Store"
                       width={120}
                       height={40}
+                      className="w-24 sm:w-[120px] h-auto"
                     />
                   </a>
                   <a href={app.googlePlay} {...eventProps(key, "google_play")}>
@@ -97,13 +100,14 @@ export default function AppPromoSection({ source }: AppPromoSectionProps) {
                       alt="Get it on Google Play"
                       width={135}
                       height={40}
+                      className="w-24 sm:w-[135px] h-auto"
                     />
                   </a>
                 </div>
                 <a
                   href={app.website}
                   {...eventProps(key, "website")}
-                  className="mt-2 text-xs text-gray-600 underline hover:text-gray-900"
+                  className="mt-2 text-[11px] sm:text-xs text-gray-600 underline hover:text-gray-900"
                 >
                   Or sign up on the website for a better price
                 </a>
