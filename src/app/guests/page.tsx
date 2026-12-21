@@ -55,7 +55,6 @@ export default function GuestsPage() {
           <p className="mt-3 text-sm text-gray-400">
             {guests.length} guest{guests.length !== 1 ? "s" : ""}
           </p>
-          <AppPromoSection source="guests-hub" />
         </div>
       </section>
 
@@ -89,6 +88,7 @@ export default function GuestsPage() {
               </Link>
             ))}
           </div>
+          <AppPromoSection source="guests-hub" />
         </div>
       </section>
 
