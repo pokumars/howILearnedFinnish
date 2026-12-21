@@ -49,7 +49,6 @@ export default function LearnFinnishPage() {
 
       <section className="py-12">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <AppPromoSection source="learn-finnish-hub" />
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {tagData.map((tag) => {
               const count = episodes.filter((e) => e.tags.includes(tag.filterTag)).length;
@@ -68,6 +67,7 @@ export default function LearnFinnishPage() {
               );
             })}
           </div>
+          <AppPromoSection source="learn-finnish-hub" />
         </div>
       </section>
 
