@@ -72,15 +72,6 @@ export default function Home() {
                 Find your situation
                 <ArrowDown className="w-4 h-4" />
               </a>
-              <Link
-                href={`/episode/${latestEpisode.id}`}
-                className="inline-flex items-center justify-center gap-2 border border-white text-white px-6 py-3 rounded-lg font-medium hover:bg-purple-700 transition-colors duration-200"
-                data-umami-event="hero_click"
-                data-umami-event-target="latest_episode"
-              >
-                Watch the latest episode
-                <ArrowRight className="w-4 h-4" />
-              </Link>
             </div>
             <p className="mt-6 text-sm text-purple-200">
               {episodes.length} episodes · guests from {countryCount} countries

@@ -4,7 +4,6 @@ import {
   ArrowRight,
   FileText,
   BookOpen,
-  ClipboardCheck,
   Headphones,
 } from "lucide-react";
 import Image from "next/image";
@@ -22,23 +21,6 @@ export const metadata: Metadata = buildMetadata({
 // can tell bio-link (Instagram/TikTok) visitors apart from other referrals.
 const CITIZENSHIP_BIO_URL =
   "https://www.finlandcitizenshiptest.fi/en?utm_source=howilearnedfinnish&utm_medium=quick_links&utm_campaign=bio_link#waitlist";
-
-const choices = [
-  {
-    icon: <ClipboardCheck className="w-7 h-7 text-white" />,
-    title: "Preparing for the Finnish citizenship test?",
-    description: "Join the waitlist for FinlandCitizenshipTest.fi",
-    href: CITIZENSHIP_BIO_URL,
-    color: "bg-blue-600",
-  },
-  {
-    icon: <Headphones className="w-7 h-7 text-white" />,
-    title: "Want to learn Finnish?",
-    description: "Listen to the How I Learned Finnish podcast",
-    href: "#podcast",
-    color: "bg-purple-600",
-  },
-];
 
 const width = 24;
 const height = 24;
@@ -99,7 +81,15 @@ const socialMediaLinks = [
   },
 ];
 
-const quickLinks = [
+interface QuickLink {
+  icon: React.ReactNode;
+  title: string;
+  description: string;
+  href: string;
+  color?: string;
+}
+
+const quickLinks: QuickLink[] = [
   {
     icon: (
       <Image
@@ -158,44 +148,108 @@ const quickLinks = [
   },
 ];
 
+// Kept short so each row stays at two lines on phones
+// Images are unoptimized because Next's compression blurs them at this size
+const waitlists: QuickLink[] = [
+  {
+    icon: (
+      <Image
+        src="/finland-citizenship-test.png"
+        alt=""
+        unoptimized
+        width={48}
+        height={48}
+        className="w-12 h-12 object-contain"
+      />
+    ),
+    title: "Finnish citizenship test",
+    description: "Join my study app waitlist",
+    href: CITIZENSHIP_BIO_URL,
+  },
+  {
+    icon: (
+      <Image
+        src="/ring-your-friends.png"
+        alt=""
+        unoptimized
+        width={48}
+        height={48}
+        className="w-12 h-12 rounded-lg"
+      />
+    ),
+    title: "Ring Your Friends",
+    description: "Join my new app's waitlist",
+    href: "https://www.ringyourfriends.com/?utm_source=howilearnedfinnish&utm_medium=quick_links&utm_campaign=waitlist#join",
+  },
+];
+
+function QuickLinkRow({ link, section }: { link: QuickLink; section: string }) {
+  return (
+    <a
+      href={link.href}
+      className="bg-white rounded-lg p-4 sm:p-6 shadow-sm hover:shadow-md transition-shadow duration-200 flex items-center justify-between gap-4 group"
+      data-umami-event="quick_link_click"
+      data-umami-event-link-title={link.title}
+      data-umami-event-destination={link.href}
+      data-umami-event-link-section={section}
+    >
+      <div className="flex items-center gap-4">
+        <div
+          className={`w-12 h-12 ${link.color ?? ""} rounded-lg flex items-center justify-center flex-shrink-0`}
+        >
+          {link.icon}
+        </div>
+        <div>
+          <h3 className="font-semibold text-gray-800 group-hover:text-purple-600 transition-colors duration-200">
+            {link.title}
+          </h3>
+          <p className="text-gray-600 text-sm">{link.description}</p>
+        </div>
+      </div>
+      <ArrowRight className="w-5 h-5 flex-shrink-0 text-gray-400 group-hover:text-purple-600 transition-colors duration-200" />
+    </a>
+  );
+}
+
 export default function QuickLinks() {
   return (
     <div className="min-h-screen bg-white">
       <Navigation />
 
-      {/* Two doors: citizenship test or podcast */}
+      {/* Waitlists, then the way in to the podcast */}
       <section className="pt-6 pb-8 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <h1 className="sr-only">
             How I Learned Finnish - with Ohe
           </h1>
-          <div className="grid gap-4 md:grid-cols-2">
-            {choices.map((choice) => (
-              <a
-                key={choice.title}
-                href={choice.href}
-                className={`${choice.color} text-white rounded-xl p-6 shadow-md hover:shadow-lg hover:brightness-110 transition duration-200 flex items-center justify-between gap-4 group`}
-                data-umami-event="quick_link_click"
-                data-umami-event-link-title={choice.title}
-                data-umami-event-destination={choice.href}
-                data-umami-event-link-section="choice"
-              >
-                <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
-                    {choice.icon}
-                  </div>
-                  <div>
-                    <h2 className="font-bold text-lg leading-snug">
-                      {choice.title}
-                    </h2>
-                    <p className="text-white/90 text-sm mt-1">
-                      {choice.description}
-                    </p>
-                  </div>
-                </div>
-                <ArrowRight className="w-5 h-5 flex-shrink-0 group-hover:translate-x-1 transition-transform duration-200" />
-              </a>
+          <h2 className="sr-only">Apps I&apos;m building</h2>
+          <div className="grid gap-4">
+            {waitlists.map((link) => (
+              <QuickLinkRow key={link.title} link={link} section="waitlist" />
             ))}
+            <a
+              href="#podcast"
+              className="bg-purple-600 text-white rounded-xl p-4 sm:p-6 shadow-md hover:shadow-lg hover:brightness-110 transition duration-200 flex items-center justify-between gap-4 group"
+              data-umami-event="quick_link_click"
+              data-umami-event-link-title="Want to learn Finnish?"
+              data-umami-event-destination="#podcast"
+              data-umami-event-link-section="choice"
+            >
+              <div className="flex items-center gap-4">
+                <div className="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <Headphones className="w-7 h-7 text-white" />
+                </div>
+                <div>
+                  <h2 className="font-bold text-lg leading-snug">
+                    Want to learn Finnish?
+                  </h2>
+                  <p className="text-white/90 text-sm mt-1">
+                    Listen to the How I Learned Finnish podcast
+                  </p>
+                </div>
+              </div>
+              <ArrowRight className="w-5 h-5 flex-shrink-0 group-hover:translate-x-1 transition-transform duration-200" />
+            </a>
           </div>
         </div>
       </section>
@@ -240,30 +294,7 @@ export default function QuickLinks() {
           </h2>
           <div className="grid gap-4">
             {quickLinks.map((link) => (
-              <a
-                key={link.title}
-                href={link.href}
-                className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow duration-200 flex items-center justify-between group"
-                data-umami-event="quick_link_click"
-                data-umami-event-link-title={link.title}
-                data-umami-event-destination={link.href}
-                data-umami-event-link-section="primary"
-              >
-                <div className="flex items-center gap-4">
-                  <div
-                    className={`w-12 h-12 ${link.color} rounded-lg flex items-center justify-center flex-shrink-0`}
-                  >
-                    {link.icon}
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-800 group-hover:text-purple-600 transition-colors duration-200">
-                      {link.title}
-                    </h3>
-                    <p className="text-gray-600 text-sm">{link.description}</p>
-                  </div>
-                </div>
-                <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-purple-600 transition-colors duration-200" />
-              </a>
+              <QuickLinkRow key={link.title} link={link} section="primary" />
             ))}
           </div>
         </div>
