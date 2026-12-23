@@ -178,7 +178,7 @@ const waitlists: QuickLink[] = [
       />
     ),
     title: "Ring Your Friends",
-    description: "Join my new app's waitlist",
+    description: "Friend reminder app waitlist",
     href: "https://www.ringyourfriends.com/?utm_source=howilearnedfinnish&utm_medium=quick_links&utm_campaign=waitlist#join",
   },
 ];
