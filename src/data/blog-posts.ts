@@ -1961,4 +1961,118 @@ Once you can hold a basic conversation and your listening starts catching up, th
 For now, though: pick your one resource, learn your ten functional phrases, put some Finnish audio on today, and start. Every person on this podcast who's now fluent was once exactly as unsure as you are right now.
 `,
   },
+  {
+    slug: "easy-finnish-books-by-level",
+    readNext: [
+      "/episode/13",
+      "/resources/reading",
+      "/blog/how-to-learn-finnish-as-a-beginner",
+    ],
+    title: "Easy Finnish Books by Level: What to Read at A1, A2, B1 and B2",
+    author: 'Oheneba "Ohe" Poku-Marboah',
+    authorUrl: "https://x.com/pokumars",
+    publishDate: "2026-12-28",
+    metaDescription:
+      "Real books in easy Finnish (selkokieli), sorted by level from A1 to C1: novels, short stories and non-fiction, plus what podcast guests read and where to borrow them.",
+    excerpt:
+      "You don't have to wait until you're fluent to read a real book in Finnish. Here are novels, short stories and non-fiction sorted by level, with a few extra picks for A2.",
+    content: `A guest saw me reading a book about economics in Finnish and asked what they could read themselves. They're at A2, so I wasn't going to hand them mine. But there are proper books they can read already, and I went looking for them.
+
+I've left out textbooks and grammar exercises. You have enough of those. These are books you'd read because you want to know how they end, plus some non-fiction.
+
+**Short answer for A2:** start with [*Odotan aurinkoa*](https://www.humak.fi/wp-content/uploads/2019/11/Humanistinen-ammattikorkeakoulu_selkokirja_Odotan-aurinkoa_verkkojulkaisu_FINAL_141119.pdf), a free PDF of short true stories by young people who had just moved to Finland. Then try the easy Finnish version of *Muumipeikko ja pyrstötähti*. If you get through those, try the thriller *Punainen kuin veri*.
+
+## The word to search for is selkokirja
+
+A *selkokirja* is a book in *selkokieli*, or easy Finnish. The words are common ones and the sentences are short. Some are written that way from the start, while others are normal novels that somebody has rewritten. You can recognise them by the [selko symbol, an arrow shaped like an S](https://selkokeskus.fi/in-english/?p=122).
+
+Check for the symbol before you borrow anything. Many of these books also exist in normal Finnish under the same title, and it's easy to go home with the hard one.
+
+## How I sorted the levels
+
+Easy Finnish books rarely have a level printed on them, so I pieced this together from a few places:
+
+- A [reading list made for vocational students](https://aoe.fi/materiaali/5200), including people learning Finnish, says few easy Finnish books suit A1 to A2.1. Many suit B level, and some already work at A2.2.
+- [Lahti library's reading diploma for Finnish learners](https://lastufinna.lahti.fi/2026/08/17/lukudiplomi-suomea-opiskelevalle/) sorts easy Finnish books into three steps, from easiest to hardest.
+- Teachers sometimes name a level for a specific book.
+
+For the rest, the level is my own estimate. I could be off by a step, so read two pages before you commit.
+
+## A1 to A2.1: keep it very short
+
+There isn't much for adults at this level. Go to the children's section and don't be embarrassed about it. [Jojo](/episode/8) read children's books too: "in the early stages I would read like children's book. Because that's what I would understand."
+
+- ***Neljä vuodenaikaa*** (Seija and Juha Samela): non-fiction about the four seasons, 88 illustrated pages. It's on Lahti's easiest step and shelved for adults.
+- ***Miina ja Manu kirjastossa***: a children's picture book on the same step.
+- **[Papunet's free online books](https://papunet.net/materiaalit/selkokieliset-verkkokirjat/)**: stories and non-fiction in easy Finnish that you can read on your phone.
+- **Shop leaflets.** Not a book, but [Hamed](/episode/10) started with paper ads, and [Chloe](/episode/13) read the Tokmanni and Citymarket ones that came through the door.
+
+## A2: your first whole book
+
+If you're where my guest is, pick something short, or something made of short pieces. Getting to the end matters more than which book it is.
+
+- ***Odotan aurinkoa***: nine young people tell how they came to Finland, what they miss and what they find strange. The sentences are short and the topics are ones you already have words for. The introduction even says this may be the first book you read all the way through. [Free PDF](https://www.humak.fi/wp-content/uploads/2019/11/Humanistinen-ammattikorkeakoulu_selkokirja_Odotan-aurinkoa_verkkojulkaisu_FINAL_141119.pdf).
+- ***Muumipeikko ja pyrstötähti*** (Tove Jansson, easy Finnish version from 2019): a comet is heading for Moominvalley. Helsinki's adult education centre read it in a [book circle with a starting level of about A2](https://www.hel.fi/fi/uutiset/olen-nyt-itsevarmempi-kun-puhun-suomea-tyovaenopiston-selkolukupiirissa-luetaan-kirja-ja). Be warned that it has a lot of strange words for sounds, which even the people in that group had to ask about.
+- ***Hyvä päivä*** (Tuija Takala): very short stories about adults, some of them Finnish learners. The whole book is 63 pages.
+- ***Saunahetkiä*** (Katri Savola and Johanna Veistinen): short stories that all happen in a sauna, which is about as Finnish as it gets. Lahti puts it on the easiest step.
+- ***Vuosi joka katosi*** (Titta Kemppainen): a 111-page youth novel, also on the easiest step. Try this if you want one long story.
+- ***Juttuja Suomesta*** (Liisa Pyykkönen): short texts about Finland. It's 252 pages long, but you don't have to read them in order.
+- ***Titanic: maailman suurin laiva*** (Silja Vuorikuru): the story of the ship and the people on it. It was [voted the best easy Finnish non-fiction book](https://selkokeskus.fi/selkokirjallisuus/suomen-paras-selkokirja/), and one voter said it was the first Finnish book they had read, without needing a dictionary.
+
+## A2.2 to B1: real novels
+
+From here on you have far more to choose from. If you're a strong A2, you can try these already.
+
+- ***Punainen kuin veri*** (Salla Simukka): a teenager in Tampere gets pulled into a mystery about a bag of bloody 500-euro notes. Hanna Männikkölahti, who adapted it, [recommends it from A2 or B1](https://randomfinnishlesson.blogspot.com/2017/07/salla-simukkas-novel-punainen-kuin-veri.html). It's also [Chloe's](/episode/13) pick: "I always come back to that book when I'm helping others." There are two more in the series, and free exercises online.
+- ***Toppatakin alla on sydän*** (Tuija Hannula): 30 short, funny pieces about life in Finland, written for immigrants.
+- ***Yösyöttö*** (Eve Hietamies): Antti's wife leaves and he's alone with a newborn. If you like the family, there are four more books about them.
+- ***Juurihoito*** (Miika Nousiainen): two brothers travel through four countries looking for their father. The person who adapted it says it's the one most likely to make you giggle.
+- ***Tuntematon Kimi Räikkönen*** (Kari Hotakainen): a writer spends a year following Kimi around. If you watch Formula 1, start with this one. It's 120 pages.
+- ***Ensimmäinen murhani*** (Leena Lehtolainen): the start of the Maria Kallio detective series, with several more in easy Finnish.
+- ***Tulin Suomeen*** (Satu Leisko): immigrants tell their own stories. Lahti has it on the hardest of its three steps, so leave it until you've read a couple of others.
+- **Classics you may already know:** *Frankenstein*, *Baskervillen koira* (Sherlock Holmes) and *Pikku prinssi* (The Little Prince) all have easy Finnish versions. It helps a lot when you already know the plot.
+
+### If you want to read about money
+
+My guest had seen me with an economics book, so I checked, and there are two in easy Finnish. I'd wait until B1 for both, because money comes with its own vocabulary.
+
+- ***Raha ja talous*** (Mats Österback): budgeting, saving, buying a first home and how the economy works. It's 52 pages, so I'd start with this one.
+- ***Vaurastu viisaasti*** (Esa Juntunen): how to spend, earn and invest. The easy version came out in 2026, and its adapter has published a [Finnish-English word list](https://randomfinnishlesson.blogspot.com/2026/03/finnishenglish-vocabulary-from-vaurastu.html) for it. Go through the list before you open the book.
+
+## B2: your first books in normal Finnish
+
+Choose books about everyday things, or stories you already know. You'll have enough to deal with in the language.
+
+- **Read the same book twice.** Lahti library suggests reading a book in easy Finnish first and then in normal Finnish. *Yösyöttö*, *Juurihoito* and *Mielensäpahoittaja* all exist in both.
+- ***KonMari: siivouksen elämänmullistava taika*** (Marie Kondo): this worked for [me](/episode/2). It's about things in your home, so you've already met many of the words. I still looked up a lot of them.
+- ***Sieluni kyyneleet*** (Kim Hyun Hee): the memoir of a North Korean spy. I found it a good level: new words, but not so many that I wanted to give up.
+- ***Minun tarinani*** (Michelle Obama): [Magdalene](/episode/7) read it in Finnish and called it "just so captivating". It's over 500 pages, so make sure you actually want to spend that long with Michelle Obama.
+- **Agatha Christie in Finnish.** [Chloe](/episode/13) started trying these because the stories were familiar: "I've read them in English a million times."
+
+## C1: normal Finnish novels
+
+- **Ilkka Remes:** [Anita](/episode/3) read one of his thrillers after eight or nine years in Finland, and said it helped a lot with building sentences.
+- **Mika Waltari and *Hobitti*** (The Hobbit): both recommended by [Matthias](/episode/11). Be careful with Waltari's *Sinuhe egyptiläinen*, though. [Jamie](/episode/12) got through one paragraph: "this is just torture."
+- ***Sapiens*** (Yuval Noah Harari): don't make my mistake. This was the first one I tried, and I hadn't even read it in English. I needed a dictionary for every line and gave up after about a third. One day I asked a friend what *nisäkäs* means. It means mammal. That's when I realised I don't need words like mammal in my day-to-day life, and I put the book away.
+
+## How to tell if a book is right for you
+
+You want a book that's difficult enough to teach you something, but not so difficult that you give up. Open it in the middle and read two pages. If you can follow the story and only look up a few words per page, take it home. If you need the dictionary in every sentence, put it back and go down a level. That was me with *Sapiens*. It's all stop, start, stop, start, and nothing flows.
+
+If you understand everything, read it anyway and go up a level next time.
+
+You also don't have to look up every word. Look up the ones that keep coming back, or the ones that stop you understanding what's happening.
+
+## Where to get them
+
+- **Your library.** Search for *selkokirja* on [Finna](https://finna.fi), or on [Helmet](https://www.helmet.fi) in the Helsinki region. If you can't find the shelf, ask: *"Missä teillä on selkokirjat?"* (Where are your easy Finnish books?)
+- **E-books.** Selkokeskus, the Finnish centre for easy language, keeps a [list of easy Finnish e-books](https://selkokeskus.fi/selkokirjallisuus/selkokieliset-e-kirjat/), including free ones.
+- **The full list.** Selkokeskus also has a [database of over 600 easy Finnish books](https://selkokeskus.fi/selkokirjallisuus/selkokirjatietokanta/). Search by topic, for example *rikos* (crime) or *historia*.
+- **Samples.** Hanna Männikkölahti has [sample pages from the books she has adapted](https://www.hannamannikkolahti.com), so you can test the level at home.
+
+If asking at the library makes you nervous, [Kseniia](/episode/9) knows the feeling. Kseniia went to ask for a simple children's book in Finnish, couldn't follow the answer, and ran out trying not to cry. About a year later came the first Finnish song Kseniia ever understood the lyrics of. So go anyway. Write the title down and show it to them if you have to.
+
+You can see [everything our guests have read](/resources/reading) on the resources page. If you've finished a Finnish book that should be here, tell me which one and what level you were at.
+`,
+  },
 ];

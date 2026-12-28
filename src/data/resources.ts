@@ -429,7 +429,7 @@ export const resources: Resource[] = [
     id: "sinuhe-egyptilainen",
     name: "Sinuhe Egyptiläinen",
     description:
-      "Finnish historical novel by Mika Waltari. Jamie read it as an advanced reading challenge.",
+      "Finnish historical novel by Mika Waltari. Jamie was lent a copy and gave up after the first paragraph, so save it for an advanced level.",
     category: "Reading",
     mentions: [{ personName: "Jamie", episodeId: 12 }],
   },
